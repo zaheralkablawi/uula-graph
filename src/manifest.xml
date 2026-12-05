@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:bt="http://schemas.microsoft.com/office/officeappbasictypes/1.0"
+  xmlns:ov="http://schemas.microsoft.com/office/taskpaneappversionoverrides"
+  xsi:type="TaskPaneApp">
+  <Id>5ba7708e-0b2d-43dd-b12d-135c3c4bb191</Id>
+  <Version>1.1.0.0</Version>
+  <ProviderName>Zaher Alkablawi</ProviderName>
+  <DefaultLocale>ar-SA</DefaultLocale>
+  <DisplayName DefaultValue="UULA Graph"/>
+  <Description DefaultValue="رسم الدوال والأشكال الهندسية وإدراجها في العرض أو المستند"/>
+  <IconUrl DefaultValue="https://zaheralkablawi.github.io/uula-graph/icon-32.png"/>
+  <HighResolutionIconUrl DefaultValue="https://zaheralkablawi.github.io/uula-graph/icon-80.png"/>
+  <SupportUrl DefaultValue="https://zaheralkablawi.github.io/uula-graph/taskpane.html"/>
+  <AppDomains>
+    <AppDomain>https://zaheralkablawi.github.io</AppDomain>
+  </AppDomains>
+  <Hosts>
+    <Host Name="Presentation"/>
+    <Host Name="Document"/>
+  </Hosts>
+  <DefaultSettings>
+    <SourceLocation DefaultValue="https://zaheralkablawi.github.io/uula-graph/taskpane.html"/>
+  </DefaultSettings>
+  <Permissions>ReadWriteDocument</Permissions>
+  <VersionOverrides xmlns="http://schemas.microsoft.com/office/taskpaneappversionoverrides" xsi:type="VersionOverridesV1_0">
+    <Hosts>
+      <Host xsi:type="Presentation">
+        <DesktopFormFactor>
+          <ExtensionPoint xsi:type="PrimaryCommandSurface">
+            <OfficeTab id="TabHome">
+              <Group id="UULAGraph.Group">
+                <Label resid="UULAGraph.Label"/>
+                <Icon><bt:Image size="16" resid="Icon16"/><bt:Image size="32" resid="Icon32"/><bt:Image size="80" resid="Icon80"/></Icon>
+                <Control xsi:type="Button" id="UULAGraph.Open">
+                  <Label resid="UULAGraph.Label"/>
+                  <Supertip><Title resid="UULAGraph.Label"/><Description resid="UULAGraph.Tip"/></Supertip>
+                  <Icon><bt:Image size="16" resid="Icon16"/><bt:Image size="32" resid="Icon32"/><bt:Image size="80" resid="Icon80"/></Icon>
+                  <Action xsi:type="ShowTaskpane"><TaskpaneId>UULAGraph</TaskpaneId><SourceLocation resid="Taskpane.Url"/></Action>
+                </Control>
+              </Group>
+            </OfficeTab>
+          </ExtensionPoint>
+        </DesktopFormFactor>
+      </Host>
+      <Host xsi:type="Document">
+        <DesktopFormFactor>
+          <ExtensionPoint xsi:type="PrimaryCommandSurface">
+            <OfficeTab id="TabHome">
+              <Group id="UULAGraph.GroupW">
+                <Label resid="UULAGraph.Label"/>
+                <Icon><bt:Image size="16" resid="Icon16"/><bt:Image size="32" resid="Icon32"/><bt:Image size="80" resid="Icon80"/></Icon>
+                <Control xsi:type="Button" id="UULAGraph.OpenW">
+                  <Label resid="UULAGraph.Label"/>
+                  <Supertip><Title resid="UULAGraph.Label"/><Description resid="UULAGraph.Tip"/></Supertip>
+                  <Icon><bt:Image size="16" resid="Icon16"/><bt:Image size="32" resid="Icon32"/><bt:Image size="80" resid="Icon80"/></Icon>
+                  <Action xsi:type="ShowTaskpane"><TaskpaneId>UULAGraph</TaskpaneId><SourceLocation resid="Taskpane.Url"/></Action>
+                </Control>
+              </Group>
+            </OfficeTab>
+          </ExtensionPoint>
+        </DesktopFormFactor>
+      </Host>
+    </Hosts>
+    <Resources>
+      <bt:Images>
+        <bt:Image id="Icon16" DefaultValue="https://zaheralkablawi.github.io/uula-graph/icon-16.png"/>
+        <bt:Image id="Icon32" DefaultValue="https://zaheralkablawi.github.io/uula-graph/icon-32.png"/>
+        <bt:Image id="Icon80" DefaultValue="https://zaheralkablawi.github.io/uula-graph/icon-80.png"/>
+      </bt:Images>
+      <bt:Urls>
+        <bt:Url id="Taskpane.Url" DefaultValue="https://zaheralkablawi.github.io/uula-graph/taskpane.html"/>
+      </bt:Urls>
+      <bt:ShortStrings>
+        <bt:String id="UULAGraph.Label" DefaultValue="UULA Graph"/>
+      </bt:ShortStrings>
+      <bt:LongStrings>
+        <bt:String id="UULAGraph.Tip" DefaultValue="رسم الدوال والأشكال الهندسية"/>
+      </bt:LongStrings>
+    </Resources>
+  </VersionOverrides>
+</OfficeApp>
